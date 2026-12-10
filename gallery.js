@@ -3,6 +3,7 @@ const viewer = document.querySelector('#image-viewer');
 if (viewer && typeof viewer.showModal === 'function') {
   const fullImage = viewer.querySelector('img');
   const label = viewer.querySelector('p');
+  const originalImage = viewer.querySelector('[data-original-image]');
   let previousLink;
 
   document.querySelectorAll('a[data-enlarge]').forEach((link) => {
@@ -14,6 +15,7 @@ if (viewer && typeof viewer.showModal === 'function') {
       label.textContent = thumbnail.alt;
       fullImage.alt = thumbnail.alt;
       fullImage.src = link.href;
+      originalImage?.setAttribute('href', link.href);
       viewer.showModal();
     });
   });
@@ -24,6 +26,7 @@ if (viewer && typeof viewer.showModal === 'function') {
 
   viewer.addEventListener('close', () => {
     fullImage.removeAttribute('src');
+    originalImage?.removeAttribute('href');
     previousLink?.focus();
   });
 }
