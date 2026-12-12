@@ -15,7 +15,7 @@ if (viewer && typeof viewer.showModal === 'function') {
       label.textContent = thumbnail.alt;
       fullImage.alt = thumbnail.alt;
       fullImage.src = link.href;
-      originalImage?.setAttribute('href', link.href);
+      originalImage?.setAttribute('href', link.dataset.original || link.href);
       viewer.showModal();
     });
   });

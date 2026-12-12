@@ -11,7 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Prata&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
-</head>
+<script src="contacts.js" defer></script></head>
 <body>
   <a class="skip" href="#main">К содержанию</a>
   <header class="bar">
@@ -22,7 +22,7 @@
         <a href="graphic.html">Графика</a>
         <a href="#contact">Контакты</a>
       </nav>
-      <a class="button" href="https://disk.yandex.ru/i/vT5EQERqNRwtWg">Резюме</a>
+      <a class="button" href="resume.html">Резюме</a>
     </div>
   </header>
 
@@ -34,7 +34,7 @@
         <h1 class="page-title">Ленточка<span>.ру</span></h1>
         <div class="lentochka-copy">
           <p class="lead">Редизайн сайта фабрики браслетов и ланьярдов. Мы обновили визуальный язык и перестроили путь от знакомства с продукцией до заявки менеджеру.</p>
-          <a class="button" href="https://lentochka.ru/">Посмотреть сайт Ленточка.ру</a>
+          <a class="button" href="https://lentochka.ru/" target="_blank" rel="noopener">Посмотреть сайт Ленточка.ру</a>
         </div>
       </div>
     </header>
@@ -47,10 +47,40 @@
       <div><dt>Команда</dt><dd>Работала с владельцем фабрики, лид-дизайнером / PM, 3D-дизайнером, разработчиками, съёмочной группой и SEO-специалистом.</dd></div>
     </dl>
 
+    <section class="chapter lentochka-panel lentochka-archive" aria-labelledby="archive-title">
+      <div class="chapter-head">
+        <h2 id="archive-title">С чего начали</h2>
+        <div class="lentochka-copy">
+          <p>У фабрики была большая клиентская база, и постоянные клиенты продолжали заказывать. Заказчик заметил, что по визуальной подаче сайт стал уступать конкурентам, и пришёл с запросом на обновление.</p>
+          <p>Старый сайт уже показывал ассортимент и поддерживал 3D-конструктор и тёмную тему. Резкие цветовые сочетания, градиенты и плотные блоки отвлекали от изделий, а слабая типографическая иерархия затрудняла чтение.</p>
+        </div>
+      </div>
+      <div class="shots lentochka-thirds">
+        <figure class="visual">
+          <a class="visual-link" href="assets/lentochka/archive-home.webp" data-enlarge aria-label="Увеличить изображение. Браслеты и меню продукции на старом сайте">
+            <img src="assets/lentochka/archive-home.webp" width="560" height="274" alt="Браслеты и меню продукции на старом сайте" loading="lazy" decoding="async">
+          </a>
+          <figcaption>Старая витрина</figcaption>
+        </figure>
+        <figure class="visual">
+          <a class="visual-link" href="assets/lentochka/archive-assortment.webp" data-enlarge aria-label="Увеличить изображение. Карточки категорий и краткая примерка цвета на старом сайте">
+            <img src="assets/lentochka/archive-assortment.webp" width="560" height="274" alt="Карточки категорий и краткая примерка цвета на старом сайте" loading="lazy" decoding="async">
+          </a>
+          <figcaption>Ассортимент и цвет</figcaption>
+        </figure>
+        <figure class="visual">
+          <a class="visual-link" href="assets/lentochka/archive-pricing.webp" data-enlarge aria-label="Увеличить изображение. Карточки тарифов с красными градиентами на старом сайте">
+            <img src="assets/lentochka/archive-pricing.webp" width="560" height="274" alt="Карточки тарифов с красными градиентами на старом сайте" loading="lazy" decoding="async">
+          </a>
+          <figcaption>Градиенты в интерфейсе</figcaption>
+        </figure>
+      </div>
+    </section>
+
     <section class="chapter" id="constructor" aria-labelledby="constructor-title">
       <div class="chapter-head">
         <h2 id="constructor-title">От цвета<br>до заявки</h2>
-        <p>На главной мы оставили быструю примерку цвета. В карточке товара клиент может настроить изделие и отправить заявку менеджеру.</p>
+        <p>На главной странице распологается обрезанный 3Д конструктор на примерку цвета. В карточке товара уже полная версия конструктора, где клиент может настроить изделие и отправить менеджеру уже заполненную заявку.</p>
       </div>
 
       <div class="lentochka-comparison" aria-label="Компоновка конструктора до и после редизайна" role="group">
@@ -85,64 +115,28 @@
       </div>
     </section>
 
-    <section class="chapter lentochka-panel lentochka-archive" aria-labelledby="archive-title">
-      <div class="chapter-head">
-        <h2 id="archive-title">С чего начали</h2>
-        <div class="lentochka-copy">
-          <p>У фабрики была большая клиентская база, и постоянные клиенты продолжали заказывать. Заказчик заметил, что по визуальной подаче сайт стал уступать конкурентам, и пришёл с запросом на обновление.</p>
-          <p>Старый сайт уже показывал ассортимент и поддерживал 3D-конструктор и тёмную тему. Резкие цветовые сочетания, градиенты и плотные блоки отвлекали от изделий, а слабая типографическая иерархия затрудняла чтение.</p>
-        </div>
-      </div>
-      <div class="shots lentochka-thirds">
-        <figure class="visual">
-          <a class="visual-link" href="assets/lentochka/archive-home.webp" data-enlarge aria-label="Увеличить изображение. Браслеты и меню продукции на старом сайте">
-            <img src="assets/lentochka/archive-home.webp" width="560" height="274" alt="Браслеты и меню продукции на старом сайте" loading="lazy" decoding="async">
-          </a>
-          <figcaption>Старая витрина</figcaption>
-        </figure>
-        <figure class="visual">
-          <a class="visual-link" href="assets/lentochka/archive-assortment.webp" data-enlarge aria-label="Увеличить изображение. Карточки категорий и краткая примерка цвета на старом сайте">
-            <img src="assets/lentochka/archive-assortment.webp" width="560" height="274" alt="Карточки категорий и краткая примерка цвета на старом сайте" loading="lazy" decoding="async">
-          </a>
-          <figcaption>Ассортимент и цвет</figcaption>
-        </figure>
-        <figure class="visual">
-          <a class="visual-link" href="assets/lentochka/archive-pricing.webp" data-enlarge aria-label="Увеличить изображение. Карточки тарифов с красными градиентами на старом сайте">
-            <img src="assets/lentochka/archive-pricing.webp" width="560" height="274" alt="Карточки тарифов с красными градиентами на старом сайте" loading="lazy" decoding="async">
-          </a>
-          <figcaption>Градиенты в интерфейсе</figcaption>
-        </figure>
-      </div>
-    </section>
-
     <section class="chapter" aria-labelledby="concept-title">
       <div class="chapter-head">
         <h2 id="concept-title">Красная нить</h2>
         <p>Чтобы сайт выглядел чище и дружелюбнее, мы сделали светлый фон, выстроили типографику и оставили красный для акцентов. Прозрачные элементы добавляют глубину, а красная лента связывает экраны и отсылает к названию фабрики и образу красной нити судьбы.</p>
       </div>
 
-      <figure class="visual lentochka-video">
-        <iframe src="https://player.vimeo.com/video/1185924826" title="Презентация процесса редизайна Ленточка.ру" width="1280" height="720" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
-        <figcaption><a href="https://vimeo.com/1185924826?fl=pl&amp;fe=vl">Смотреть презентацию процесса на Vimeo</a></figcaption>
+      <figure class="visual lentochka-concept">
+        <img src="assets/lentochka/visual-concept-full.png" width="2205" height="1320" alt="Примеры страниц и элементов с красной лентой и объёмной графикой" loading="lazy" decoding="async">
+        <figcaption>Визуальный язык в элементах сайта</figcaption>
       </figure>
 
       <div class="shots lentochka-thirds lentochka-references">
+        <figure class="visual lentochka-video">
+          <iframe src="https://player.vimeo.com/video/1185924826" title="Презентация процесса редизайна Ленточка.ру" width="1280" height="720" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+          <figcaption>Презентация с идеями для концепта</figcaption>
+        </figure>
         <figure class="visual">
-          <a class="visual-link" href="assets/lentochka/red-thread-reference.png" data-enlarge aria-label="Увеличить изображение. Подборка изображений с красной нитью">
-            <img src="assets/lentochka/red-thread-reference.png" width="828" height="598" alt="Подборка изображений с красной нитью" loading="lazy" decoding="async">
-          </a>
+          <img src="assets/lentochka/red-thread-reference.png" width="828" height="598" alt="Подборка изображений с красной нитью" loading="lazy" decoding="async">
           <figcaption>Основа идеи для красной ленты</figcaption>
         </figure>
-        <figure class="visual lentochka-tall">
-          <a class="visual-link" href="assets/lentochka/visual-concept-full.png" data-enlarge aria-label="Увеличить изображение. Примеры страниц и элементов с красной лентой и объёмной графикой">
-            <img src="assets/lentochka/visual-concept.webp" width="1166" height="2390" alt="Примеры страниц и элементов с красной лентой и объёмной графикой" loading="lazy" decoding="async">
-          </a>
-          <figcaption>Визуальный язык в элементах сайта</figcaption>
-        </figure>
         <figure class="visual">
-          <a class="visual-link" href="assets/lentochka/product-render.png" data-enlarge aria-label="Увеличить изображение. Предложенный 3D-визуал с фирменной графикой Ленточки">
-            <img src="assets/lentochka/product-render.png" width="721" height="694" alt="Предложенный 3D-визуал с фирменной графикой Ленточки" loading="lazy" decoding="async">
-          </a>
+          <img src="assets/lentochka/product-render.png" width="721" height="694" alt="Предложенный 3D-визуал с фирменной графикой Ленточки" loading="lazy" decoding="async">
           <figcaption>Вариант 3D-графики для конструктора</figcaption>
         </figure>
       </div>
@@ -171,13 +165,11 @@
           <a class="visual-link" href="assets/lentochka/dark-theme-full.png" data-enlarge aria-label="Увеличить изображение. Подборка экранов обновлённого сайта в тёмном режиме">
             <img src="assets/lentochka/dark-theme.png" width="1680" height="3133" alt="Подборка экранов обновлённого сайта в тёмном режиме" loading="lazy" decoding="async">
           </a>
-          <figcaption>Экраны тёмной версии</figcaption>
         </figure>
         <figure class="visual">
           <a class="visual-link" href="assets/lentochka/dark-details.png" data-enlarge aria-label="Увеличить изображение. Карточка товара и раздел новостей в светлой и тёмной теме">
             <img src="assets/lentochka/dark-details.png" width="1006" height="1226" alt="Карточка товара и раздел новостей в светлой и тёмной теме" loading="lazy" decoding="async">
           </a>
-          <figcaption>Сравнение светлой и тёмной тем</figcaption>
         </figure>
       </div>
     </section>
@@ -191,31 +183,31 @@
           <a class="visual-link" href="assets/lentochka/mobile-01.png" data-enlarge aria-label="Открыть мобильный экран 1">
             <img src="assets/lentochka/mobile-01.png" width="480" height="960" alt="Мобильный экран 1" loading="lazy" decoding="async">
           </a>
-          <figcaption>Экран 1</figcaption>
+          <figcaption>Главная страница</figcaption>
         </figure>
         <figure class="visual">
           <a class="visual-link" href="assets/lentochka/mobile-02.png" data-enlarge aria-label="Открыть мобильный экран 2">
             <img src="assets/lentochka/mobile-02.png" width="480" height="960" alt="Мобильный экран 2" loading="lazy" decoding="async">
           </a>
-          <figcaption>Экран 2</figcaption>
+          <figcaption>Каталог</figcaption>
         </figure>
         <figure class="visual">
           <a class="visual-link" href="assets/lentochka/mobile-03.png" data-enlarge aria-label="Открыть мобильный экран 3">
             <img src="assets/lentochka/mobile-03.png" width="480" height="960" alt="Мобильный экран 3" loading="lazy" decoding="async">
           </a>
-          <figcaption>Экран 3</figcaption>
+          <figcaption>Карточка товара</figcaption>
         </figure>
         <figure class="visual">
           <a class="visual-link" href="assets/lentochka/mobile-04.png" data-enlarge aria-label="Открыть мобильный экран 4">
             <img src="assets/lentochka/mobile-04.png" width="480" height="960" alt="Мобильный экран 4" loading="lazy" decoding="async">
           </a>
-          <figcaption>Экран 4</figcaption>
+          <figcaption>Контакты</figcaption>
         </figure>
         <figure class="visual">
           <a class="visual-link" href="assets/lentochka/mobile-05.png" data-enlarge aria-label="Открыть мобильный экран 5">
             <img src="assets/lentochka/mobile-05.png" width="480" height="960" alt="Мобильный экран 5" loading="lazy" decoding="async">
           </a>
-          <figcaption>Экран 5</figcaption>
+          <figcaption>Статья</figcaption>
         </figure>
       </div>
     </section>
@@ -256,7 +248,7 @@
         <p>Вместе с командой мы обновили сайт от каталога до карточек заказа. Запустили новую компоновку 3D-конструктора, мобильную и тёмную версии сайта. Для проекта также подготовили графику и дизайн упаковки.</p>
         <p class="lentochka-metric"><strong>На 12%</strong> сократилось число пользователей, которые прерывали оформление заказа в конструкторе, по данным заказчика.</p>
         <p>Заказчик положительно оценил редизайн. По его словам, клиентам стало проще пользоваться сайтом и оформлять заказы.</p>
-        <a class="button" href="https://lentochka.ru/">Посмотреть сайт проекта</a>
+        <a class="button" href="https://lentochka.ru/" target="_blank" rel="noopener">Посмотреть сайт проекта</a>
       </div>
       <figure class="visual">
         <a class="visual-link" href="assets/lentochka/final-site.png" data-enlarge aria-label="Увеличить изображение. Запущенная главная Ленточка.ру с баннером ВК Фест">
@@ -275,8 +267,9 @@
   <footer class="wrap foot" id="contact">
     <div><a href="mailto:be.space.copy@gmail.com">be.space.copy@gmail.com</a></div>
     <div class="links">
-      <a href="https://www.behance.net/Yudakova">Behance</a>
-      <a href="https://www.linkedin.com/in/maria-yudakova-space-copy/">LinkedIn</a>
+      <a href="https://t.me/space_copy" target="_blank" rel="noopener">Telegram</a>
+      <a href="https://www.behance.net/Yudakova" target="_blank" rel="noopener">Behance</a>
+      <a href="https://www.linkedin.com/in/maria-yudakova-space-copy/" target="_blank" rel="noopener">LinkedIn</a>
     </div>
   </footer>
   <dialog id="image-viewer" class="lightbox lentochka-lightbox" aria-label="Просмотр изображения">
