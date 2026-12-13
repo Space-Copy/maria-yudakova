@@ -64,6 +64,16 @@
   margin-top: 24px;
 }
 
+.standalone-works {
+  margin-top: clamp(48px, 8vw, 100px);
+}
+
+@media (min-width: 1000px) {
+  .standalone-works .gallery-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 530px) {
   .project-caption {
     grid-template-columns: minmax(0, 1fr);
@@ -134,9 +144,9 @@
 }
 
 .brand {
-  font-family: "Prata", "Times New Roman", serif;
+  font-family: inherit;
   font-size: clamp(1.05rem, 2vw, 1.4rem);
-  font-weight: 400;
+  font-weight: 700;
   letter-spacing: -.025em;
 }
 
@@ -245,6 +255,26 @@
     position: relative;
   }
 
+  .cover-vdes {
+    --preview-color: #1d1b1e;
+    --preview-image: url("assets/previews/vdes_01.png");
+  }
+
+  .cover-bcs-express {
+    --preview-color: #29207d;
+    --preview-image: url("assets/previews/bcs-express_01.png");
+  }
+
+  .cover-ferrion {
+    --preview-color: #243c42;
+    --preview-image: url("assets/previews/ferrion_01.png");
+  }
+
+  .cover-lentochka {
+    --preview-color: #751f2b;
+    --preview-image: url("assets/previews/lentochka_01.png");
+  }
+
   .cover-thanksfood {
     --preview-color: #323232;
     --preview-image: url("assets/previews/thanksfood_01.png");
@@ -282,7 +312,7 @@
     transition: opacity .24s ease, visibility 0s linear .24s;
   }
 
-  .project:is(:hover, :focus-visible) .project-preview {
+  :is(.feature, .project):is(:hover, :focus-visible) .project-preview {
     opacity: 1;
     visibility: visible;
     transition-delay: 0s;
